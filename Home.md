@@ -12,7 +12,7 @@ On Pamban Island, Ramanathaswamy Temple is a pilgrimage site.
 The town of Kanyakumari, at India’s southernmost tip, is the site of ritual sunrises.
 <br>
 <br>
-<a href="Maha.html">Mahabalipuram Tourism</a>
+<a href="Maha.html"target="blank">Mahabalipuram Tourism</a>
   <br />
   <br />
   <a href="">Marina </a>
